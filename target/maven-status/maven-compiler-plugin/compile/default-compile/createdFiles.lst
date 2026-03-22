@@ -1,0 +1,6 @@
+com\stufy\juker\LoopSession.class
+com\stufy\juker\SpeakerManager.class
+com\stufy\juker\JukerCommand.class
+com\stufy\juker\JukerPlugin.class
+com\stufy\juker\Speaker.class
+com\stufy\juker\SpeakerListener.class

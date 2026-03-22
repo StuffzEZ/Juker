@@ -1,0 +1,17 @@
+name: Juker
+version: 1.2.0
+main: com.stufy.juker.JukerPlugin
+api-version: '1.21'
+description: Channel-based speaker plugin with looping, volume/pitch, jukebox linking, and speaker highlighting
+authors: [stufy]
+
+commands:
+  juker:
+    description: Juker speaker commands
+    usage: /juker <get|play|stop|stopall|loop|unloop|link|unlink|highlight|list> [args...]
+    permission: juker.use
+
+permissions:
+  juker.use:
+    description: Allows use of all Juker commands
+    default: op
